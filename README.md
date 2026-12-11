@@ -120,3 +120,8 @@ Spot something that could be truer, warmer, or just better? Open an issue and he
 - **Code:** MIT, see [`LICENSE`](https://github.com/psychedelicsinrecovery/.github/blob/main/LICENSE)
 - **Written content** (docs, changelog and library prose, READMEs): CC BY-SA 4.0, see [`LICENSE-CONTENT`](https://github.com/psychedelicsinrecovery/.github/blob/main/LICENSE-CONTENT)
 - **Names, logos and marks:** not covered by either license, see [`TRADEMARKS.md`](https://github.com/psychedelicsinrecovery/.github/blob/main/TRADEMARKS.md)
+
+<p align="center">
+  <img alt="PIR®, Psychedelics In Recovery™, on GitHub as a constellation: thirty-nine small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/psychedelicsinrecovery/.github/main/profile/assets/banner-constellation.svg" width="100%">
+</p>
+<p align="center"><sub>One star for each repository.</sub></p>
