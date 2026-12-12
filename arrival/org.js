@@ -35,10 +35,20 @@
   var KEY = "pir-arrival";
   var THEME_KEY = "pir-theme"; // A.L.E.X. and the desk portals read this: "dark" or "light"
 
+  // Kit 1.6 and the cookie: after a visitor asks this site not to remember (the one word "no" under
+  // pir-arrival:remember), or while the browser sends Global Privacy Control, nothing is kept here either.
+  function keeps() {
+    try {
+      if (navigator.globalPrivacyControl === true) return false;
+      return localStorage.getItem(KEY + ":remember") !== "no";
+    } catch (e) {
+      return false;
+    }
+  }
   function store(k, v) {
     try {
       if (v === undefined) return localStorage.getItem(k);
-      localStorage.setItem(k, v);
+      if (keeps()) localStorage.setItem(k, v);
     } catch (e) {
       return null;
     }
