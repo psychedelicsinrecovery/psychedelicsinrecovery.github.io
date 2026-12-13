@@ -80,6 +80,10 @@ window.REMEMBERS = {
     {
       host: "github.com",
       what: "the pictures of the people who made changes, when the welcome guide shows them"
+    },
+    {
+      host: "avatars.githubusercontent.com",
+      what: "the same pictures: GitHub sends the browser here for them"
     }
   ],
   words: {
@@ -121,7 +125,8 @@ window.REMEMBERS = {
         "fonts.googleapis.com": "la hoja de estilo de las tipografías",
         "fonts.gstatic.com": "los archivos de las tipografías",
         "cdn.jsdelivr.net": "el juego de íconos (Phosphor) y, en las páginas para donar y para el compromiso, el kit de la billetera y la comprobación de firmas, cuando se usan",
-        "github.com": "las fotos de las personas que hicieron cambios, cuando la guía de bienvenida las muestra"
+        "github.com": "las fotos de las personas que hicieron cambios, cuando la guía de bienvenida las muestra",
+        "avatars.githubusercontent.com": "las mismas fotos: GitHub envía al navegador aquí por ellas"
       },
       beside: [
         { title: "Compartido con el registro de cambios", lead: "El registro de cambios de esta dirección usa el mismo kit de bienvenida, así que sus páginas también guardan lo de arriba, y siguen la misma respuesta. Su bienvenida y la de este sitio se guardan por separado: ver una nunca oculta la otra." },
@@ -152,7 +157,8 @@ window.REMEMBERS = {
         "fonts.googleapis.com": "a folha de estilo das fontes",
         "fonts.gstatic.com": "os arquivos das fontes",
         "cdn.jsdelivr.net": "o conjunto de ícones (Phosphor) e, nas páginas de doação e de compromisso, o kit da carteira e a conferência de assinaturas, quando usados",
-        "github.com": "as fotos das pessoas que fizeram mudanças, quando o guia de boas-vindas as mostra"
+        "github.com": "as fotos das pessoas que fizeram mudanças, quando o guia de boas-vindas as mostra",
+        "avatars.githubusercontent.com": "as mesmas fotos: o GitHub manda o navegador buscá-las aqui"
       },
       beside: [
         { title: "Compartilhado com o registro de mudanças", lead: "O registro de mudanças deste endereço usa o mesmo kit de boas-vindas, então as páginas dele também guardam o que está acima, e seguem a mesma resposta. As boas-vindas dele e as deste site ficam separadas: ver uma nunca esconde a outra." },
@@ -183,7 +189,8 @@ window.REMEMBERS = {
         "fonts.googleapis.com": "la feuille de style des polices",
         "fonts.gstatic.com": "les fichiers des polices",
         "cdn.jsdelivr.net": "le jeu d'icônes (Phosphor) et, sur les pages de don et d'engagement, le kit du portefeuille et la vérification des signatures, quand on s'en sert",
-        "github.com": "les photos des personnes qui ont fait des changements, quand le guide d'accueil les montre"
+        "github.com": "les photos des personnes qui ont fait des changements, quand le guide d'accueil les montre",
+        "avatars.githubusercontent.com": "les mêmes photos : GitHub y renvoie le navigateur pour les chercher"
       },
       beside: [
         { title: "Partagé avec le registre des changements", lead: "Le registre des changements de cette adresse porte le même kit d'accueil, ses pages gardent donc aussi ce qui est ci-dessus, et suivent la même réponse. Son accueil et celui de ce site sont gardés à part : voir l'un ne cache jamais l'autre." },
@@ -214,7 +221,8 @@ window.REMEMBERS = {
         "fonts.googleapis.com": "das Stylesheet für die Schriften",
         "fonts.gstatic.com": "die Schriftdateien",
         "cdn.jsdelivr.net": "der Symbolsatz (Phosphor) und auf den Seiten zum Spenden und zur Zusage das Wallet-Kit und die Signaturprüfung, wenn sie benutzt werden",
-        "github.com": "die Bilder der Menschen, die Änderungen gemacht haben, wenn der Begrüßungs-Leitfaden sie zeigt"
+        "github.com": "die Bilder der Menschen, die Änderungen gemacht haben, wenn der Begrüßungs-Leitfaden sie zeigt",
+        "avatars.githubusercontent.com": "dieselben Bilder: GitHub schickt den Browser dafür hierher"
       },
       beside: [
         { title: "Geteilt mit dem Verzeichnis der Änderungen", lead: "Das Verzeichnis der Änderungen an dieser Adresse trägt dasselbe Begrüßungs-Kit, seine Seiten bewahren also auch das oben Genannte auf und folgen derselben Antwort. Seine Begrüßung und die dieser Seite werden getrennt gehalten: Die eine zu sehen, verbirgt nie die andere." },
