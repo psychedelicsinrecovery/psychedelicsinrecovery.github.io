@@ -8,6 +8,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psychedelicsinrecovery/.github/main/profile/assets/banner-dark.svg">
   <img alt="PIR®, Psychedelics In Recovery™: a night sky breathing toward daybreak, where constellations draw themselves in: the PIR eye traced in stars, the Three Legacies and the Fellowship's circle of twelve, joined by faint threads like mycelium along which soft pulses of light travel from star to star. A safe, sacred space to integrate and discuss the role of psychedelics in your recovery journey." src="https://raw.githubusercontent.com/psychedelicsinrecovery/.github/main/profile/assets/banner-light.svg" width="100%">
 </picture>
+<p align="center"><sub><a href="https://psychedelicsinrecovery.github.io/replay/">Play it again</a></sub></p>
 
 # PIR® — Psychedelics In Recovery™
 
@@ -124,4 +125,4 @@ Spot something that could be truer, warmer, or just better? Open an issue and he
 <p align="center">
   <img alt="PIR®, Psychedelics In Recovery™, on GitHub as a constellation: thirty-nine small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/psychedelicsinrecovery/.github/main/profile/assets/banner-constellation.svg" width="100%">
 </p>
-<p align="center"><sub>One star for each repository.</sub></p>
+<p align="center"><sub>One star for each repository. <a href="https://psychedelicsinrecovery.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
