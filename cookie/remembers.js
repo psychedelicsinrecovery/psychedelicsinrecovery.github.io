@@ -51,7 +51,7 @@ window.REMEMBERS = {
     },
     {
       title: "Other pages at this address",
-      lead: "The reading room and the procedures at this address keep nothing. The desks wear the same welcome kit and read the light above; the A.L.E.X. desk also keeps a sign-in if you sign in there (alex-web-session). The gallery, the convention pages and the committees' pages are their own sites. What they keep beyond the items above is not on this list yet, and the button here does not clear it."
+      lead: "The reading room and the procedures at this address keep nothing. The desks wear the same welcome kit and read the light above; the A.L.E.X. desk also keeps a sign-in if you sign in there (alex-web-session). The gallery, the convention pages and the committees' pages are their own sites. What they keep beyond the items above is not on this list yet, and the button here does not clear it. The calendar (/calendar/) keeps one thing, the view you last chose there (pir-calendar-view), and reads the light above; it says so in its own foot and forgets it from there, and the button here clears it too."
     }
   ],
   writers: {
@@ -130,7 +130,7 @@ window.REMEMBERS = {
       },
       beside: [
         { title: "Compartido con el registro de cambios", lead: "El registro de cambios de esta dirección usa el mismo kit de bienvenida, así que sus páginas también guardan lo de arriba, y siguen la misma respuesta. Su bienvenida y la de este sitio se guardan por separado: ver una nunca oculta la otra." },
-        { title: "Otras páginas de esta dirección", lead: "La sala de lectura y los procedimientos de esta dirección no guardan nada. Los escritorios usan el mismo kit de bienvenida y leen la luz de arriba; el escritorio A.L.E.X. también guarda una sesión iniciada si inicias sesión allí (alex-web-session). La galería, las páginas de la convención y las de los comités son sitios propios. Lo que guardan aparte de lo de arriba todavía no está en esta lista, y el botón de aquí no lo borra." }
+        { title: "Otras páginas de esta dirección", lead: "La sala de lectura y los procedimientos de esta dirección no guardan nada. Los escritorios usan el mismo kit de bienvenida y leen la luz de arriba; el escritorio A.L.E.X. también guarda una sesión iniciada si inicias sesión allí (alex-web-session). La galería, las páginas de la convención y las de los comités son sitios propios. Lo que guardan aparte de lo de arriba todavía no está en esta lista, y el botón de aquí no lo borra. El calendario (/calendar/) guarda una sola cosa, la vista que elegiste allí por última vez (pir-calendar-view), y lee la luz de arriba; lo dice en su propio pie y la olvida desde allí, y el botón de aquí también la borra." }
       ]
     },
     pt: {
@@ -162,7 +162,7 @@ window.REMEMBERS = {
       },
       beside: [
         { title: "Compartilhado com o registro de mudanças", lead: "O registro de mudanças deste endereço usa o mesmo kit de boas-vindas, então as páginas dele também guardam o que está acima, e seguem a mesma resposta. As boas-vindas dele e as deste site ficam separadas: ver uma nunca esconde a outra." },
-        { title: "Outras páginas deste endereço", lead: "A sala de leitura e os procedimentos deste endereço não guardam nada. As mesas usam o mesmo kit de boas-vindas e leem a luz de cima; a mesa A.L.E.X. também guarda uma sessão aberta se você entrar lá (alex-web-session). A galeria, as páginas da convenção e as dos comitês são sites próprios. O que eles guardam além do que está acima ainda não está nesta lista, e o botão daqui não apaga." }
+        { title: "Outras páginas deste endereço", lead: "A sala de leitura e os procedimentos deste endereço não guardam nada. As mesas usam o mesmo kit de boas-vindas e leem a luz de cima; a mesa A.L.E.X. também guarda uma sessão aberta se você entrar lá (alex-web-session). A galeria, as páginas da convenção e as dos comitês são sites próprios. O que eles guardam além do que está acima ainda não está nesta lista, e o botão daqui não apaga. O calendário (/calendar/) guarda uma só coisa, a vista que você escolheu ali por último (pir-calendar-view), e lê a luz de cima; diz isso no próprio rodapé e a esquece de lá, e o botão daqui também a apaga." }
       ]
     },
     fr: {
@@ -194,7 +194,7 @@ window.REMEMBERS = {
       },
       beside: [
         { title: "Partagé avec le registre des changements", lead: "Le registre des changements de cette adresse porte le même kit d'accueil, ses pages gardent donc aussi ce qui est ci-dessus, et suivent la même réponse. Son accueil et celui de ce site sont gardés à part : voir l'un ne cache jamais l'autre." },
-        { title: "Autres pages à cette adresse", lead: "La salle de lecture et les procédures de cette adresse ne gardent rien. Les bureaux portent le même kit d'accueil et lisent la lumière ci-dessus ; le bureau A.L.E.X. garde aussi une connexion si vous vous y connectez (alex-web-session). La galerie, les pages de la convention et celles des comités sont des sites à part. Ce qu'ils gardent en plus de ce qui est ci-dessus n'est pas encore sur cette liste, et le bouton d'ici ne l'efface pas." }
+        { title: "Autres pages à cette adresse", lead: "La salle de lecture et les procédures de cette adresse ne gardent rien. Les bureaux portent le même kit d'accueil et lisent la lumière ci-dessus ; le bureau A.L.E.X. garde aussi une connexion si vous vous y connectez (alex-web-session). La galerie, les pages de la convention et celles des comités sont des sites à part. Ce qu'ils gardent en plus de ce qui est ci-dessus n'est pas encore sur cette liste, et le bouton d'ici ne l'efface pas. Le calendrier (/calendar/) garde une seule chose, la vue choisie en dernier (pir-calendar-view), et lit la lumière ci-dessus ; il le dit dans son propre pied de page et l'oublie de là, et le bouton d'ici l'efface aussi." }
       ]
     },
     de: {
@@ -226,7 +226,7 @@ window.REMEMBERS = {
       },
       beside: [
         { title: "Geteilt mit dem Verzeichnis der Änderungen", lead: "Das Verzeichnis der Änderungen an dieser Adresse trägt dasselbe Begrüßungs-Kit, seine Seiten bewahren also auch das oben Genannte auf und folgen derselben Antwort. Seine Begrüßung und die dieser Seite werden getrennt gehalten: Die eine zu sehen, verbirgt nie die andere." },
-        { title: "Andere Seiten an dieser Adresse", lead: "Der Lesesaal und die Verfahren an dieser Adresse bewahren nichts auf. Die Schreibtische tragen dasselbe Begrüßungs-Kit und lesen das Licht oben; der Schreibtisch A.L.E.X. bewahrt außerdem eine Anmeldung auf, wenn du dich dort anmeldest (alex-web-session). Die Galerie, die Seiten des Kongresses und die der Ausschüsse sind eigene Seiten. Was sie über das oben Genannte hinaus aufbewahren, steht noch nicht auf dieser Liste, und der Knopf hier löscht es nicht." }
+        { title: "Andere Seiten an dieser Adresse", lead: "Der Lesesaal und die Verfahren an dieser Adresse bewahren nichts auf. Die Schreibtische tragen dasselbe Begrüßungs-Kit und lesen das Licht oben; der Schreibtisch A.L.E.X. bewahrt außerdem eine Anmeldung auf, wenn du dich dort anmeldest (alex-web-session). Die Galerie, die Seiten des Kongresses und die der Ausschüsse sind eigene Seiten. Was sie über das oben Genannte hinaus aufbewahren, steht noch nicht auf dieser Liste, und der Knopf hier löscht es nicht. Der Kalender (/calendar/) bewahrt nur eines auf, die zuletzt gewählte Ansicht (pir-calendar-view), und liest das Licht von oben; er sagt das in seiner eigenen Fußzeile und vergisst es von dort aus, und der Knopf hier löscht es ebenfalls." }
       ]
     }
   }

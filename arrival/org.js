@@ -207,6 +207,7 @@
         { id: "library", label: "Library", icon: "books", href: LOG + "/library", priority: 2, note: "The write-ups on how it works" },
         { id: "ledger", label: "Ledger", icon: "scroll", href: LOG + "/ledger", priority: 2, note: "Every public change, in plain words" },
         { id: "map", label: "Map", icon: "map-trifold", href: LOG + "/map", hrefs: { portal: ROOT + "/map/" }, priority: 2, note: "Every place, with a picture of each" },
+        { id: "calendar", label: "Calendar", icon: "calendar-blank", href: ROOT + "/calendar/", priority: 2, note: "Every meeting and event, in your own time zone and your own calendar app" },
         {
           // The AstroLog's foyers: each committee's stream of minutes, then the infrastructure desks
           // (not the *-desk-public helpdesk portals). Committees in the engagement order the
@@ -331,7 +332,7 @@
       groups: [
         { label: "Explore", icon: "compass", items: ["portal", "porch", "changelog", "library", "ledger", "map", "convention", "galleries", { id: "rss", label: "RSS feed", icon: "rss-simple", href: LOG + "/rss.xml" }] },
         { label: "Helpers", icon: "planet", items: ["gsrdesk", "prdesk", "techcom", "litcom", "boarddesk", "alex", "githubdesk", "catalyst", "alexandrina"] },
-        { label: "Get involved", icon: "hand-heart", items: ["community", "contact", "donate", "pledge", "service", { id: "guide", label: "Welcome guide", icon: "signpost", href: "#welcome", open: "guide" }] },
+        { label: "Get involved", icon: "hand-heart", items: ["community", "calendar", "contact", "donate", "pledge", "service", { id: "guide", label: "Welcome guide", icon: "signpost", href: "#welcome", open: "guide" }] },
         { label: "About", icon: "info", items: ["roadmap", "sustainability", "proposals", "readingroom", "resources", "home", "servicesite", "privacy", "github", "crisis"] },
       ],
       note: "Code here is MIT licensed and the words are CC BY-SA 4.0. PIR® and Psychedelics In Recovery™ are marks of Psychedelics In Recovery, a 501(&zwnj;c)(3) nonprofit.",
