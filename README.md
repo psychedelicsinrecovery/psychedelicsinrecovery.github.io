@@ -14,6 +14,8 @@
 
 *A safe, sacred space to integrate and discuss the role of psychedelics in your recovery journey*
 
+[![PIR® Calendar: every meeting, in Google Calendar or any app](https://img.shields.io/badge/PIR®_Calendar-every_meeting,_Google_first-5b2bb5?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://psychedelicsinrecovery.github.io/calendar/)
+
 [![Website](https://img.shields.io/badge/🌐_Website-www.psychedelicsinrecovery.org-2E7D32?style=flat)](https://www.psychedelicsinrecovery.org)
 [![GitHub Portal](https://img.shields.io/badge/GitHub-psychedelicsinrecovery.github.io-181717?style=flat&logo=github&logoColor=white)](https://psychedelicsinrecovery.github.io)
 &nbsp;
