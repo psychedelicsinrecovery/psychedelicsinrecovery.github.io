@@ -128,3 +128,5 @@ Spot something that could be truer, warmer, or just better? Open an issue and he
   <img alt="PIR®, Psychedelics In Recovery™, on GitHub as a constellation: thirty-nine small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/psychedelicsinrecovery/.github/main/profile/assets/banner-constellation.svg" width="100%">
 </p>
 <p align="center"><sub>One star for each repository. <a href="https://psychedelicsinrecovery.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
+
+<p align="center"><sub><a href="https://github.com/psychedelicsinrecovery/.github/blob/main/DISCLAIMER.md">Disclaimer: offered as it is, in plain words</a></sub></p>
