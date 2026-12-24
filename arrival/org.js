@@ -445,7 +445,8 @@
     // PIR is self-supporting under its traditions: it can't accept outside contributions, but it
     // can accept donations, and other organizations have sponsored the journey. The disclaimer is a
     // marked placeholder until the A.L.E.X. session writes the real wording (with the privacy
-    // policy, WooCommerce, books and merch). No wallet address, ever.
+    // policy, WooCommerce, books and merch). No wallet address, ever. The one way to give is PIR's own
+    // 7th Tradition page (GIVE), read again 2026-12-24: its sentence below is still word for word.
     // Give with crypto (kit v1.3, arrival/give/give.js) stays OFF for PIR: under its traditions PIR
     // can't accept outside contributions, and how donations and sponsorship are described is being
     // written in the A.L.E.X. session (~/code/pir/pending-tasks.md, "(Alex) Donate-page disclaimer").
@@ -490,10 +491,18 @@
           note: "PIR's own donation page on psychedelicsinrecovery.org. In its words: “The 7th Tradition, emphasizing self-sufficiency, is vital for Psychedelics in Recovery (PIR) as it ensures the group remains autonomous and free from external influence.”",
         },
       ],
+      // The window every "Donate" link at the foot of a page opens (give-window/give-window.js). It shows
+      // the ways in `give` above and the note below; these are only its own few words.
+      window: {
+        eyebrow: "Donate",
+        title: "Ways to give",
+        more: "Receipts and taxes, and thanks by name, are on the giving page.",
+        page: "Open the giving page",
+      },
       disclaimer: {
         placeholder: true,
         title: "About giving to PIR®",
-        text: "PIR® can't accept outside contributions, per its traditions, but it can accept donations, and other organizations have sponsored the journey. The full wording is being written alongside PIR's privacy policy, its shop, books and merchandise, and will replace this note.",
+        text: "This GitHub home takes no payment and holds nothing: gifts go through PIR's own page. PIR® can't accept outside contributions, per its traditions, but it can accept donations, and other organizations have sponsored the journey. The full wording is being written alongside PIR's privacy policy, its shop, books and merchandise, and will replace this note.",
       },
       ledger: {
         src: ROOT + "/donate/contributors.json",
@@ -824,7 +833,10 @@
         "Open the 7th Tradition page": "Abrir la página de la 7.ª Tradición",
         "PIR's own donation page on psychedelicsinrecovery.org. In its words: “The 7th Tradition, emphasizing self-sufficiency, is vital for Psychedelics in Recovery (PIR) as it ensures the group remains autonomous and free from external influence.”": "La propia página de donaciones de PIR en psychedelicsinrecovery.org. En sus palabras (en inglés): “The 7th Tradition, emphasizing self-sufficiency, is vital for Psychedelics in Recovery (PIR) as it ensures the group remains autonomous and free from external influence.”",
         "About giving to PIR®": "Sobre dar a PIR®",
-        "PIR® can't accept outside contributions, per its traditions, but it can accept donations, and other organizations have sponsored the journey. The full wording is being written alongside PIR's privacy policy, its shop, books and merchandise, and will replace this note.": "PIR® no puede aceptar contribuciones externas, según sus tradiciones, pero sí puede aceptar donaciones, y otras organizaciones han patrocinado el camino. El texto completo se está escribiendo junto con la política de privacidad de PIR, su tienda, sus libros y su mercancía, y reemplazará esta nota.",
+        "Ways to give": "Formas de dar",
+        "Receipts and taxes, and thanks by name, are on the giving page.": "Los recibos e impuestos, y los agradecimientos por nombre, están en la página de donaciones.",
+        "Open the giving page": "Abrir la página de donaciones",
+        "This GitHub home takes no payment and holds nothing: gifts go through PIR's own page. PIR® can't accept outside contributions, per its traditions, but it can accept donations, and other organizations have sponsored the journey. The full wording is being written alongside PIR's privacy policy, its shop, books and merchandise, and will replace this note.": "Este espacio en GitHub no recibe pagos ni guarda nada: las donaciones pasan por la propia página de PIR. PIR® no puede aceptar contribuciones externas, según sus tradiciones, pero sí puede aceptar donaciones, y otras organizaciones han patrocinado el camino. El texto completo se está escribiendo junto con la política de privacidad de PIR, su tienda, sus libros y su mercancía, y reemplazará esta nota.",
         "Contribution ledger": "Registro de contribuciones",
         "People and organizations who have given time, skills or gifts to PIR's GitHub home, and agreed to be thanked here: people by first name and last initial, in keeping with PIR's anonymity traditions.": "Personas y organizaciones que han dado tiempo, habilidades o regalos a la casa de PIR en GitHub, y que aceptaron ser agradecidas aquí: las personas, por su nombre y la inicial de su apellido, de acuerdo con las tradiciones de anonimato de PIR.",
         "Giving from a crypto wallet is planned for this page: one button for browser wallets, phone wallets and email sign-in. It isn't open yet.": "Dar desde una billetera cripto está planeado para esta página: un solo botón para billeteras del navegador, billeteras del teléfono e inicio de sesión con correo. Todavía no está abierto.",
@@ -1061,7 +1073,10 @@
         "Open the 7th Tradition page": "Abrir a página da 7ª Tradição",
         "PIR's own donation page on psychedelicsinrecovery.org. In its words: “The 7th Tradition, emphasizing self-sufficiency, is vital for Psychedelics in Recovery (PIR) as it ensures the group remains autonomous and free from external influence.”": "A própria página de doações do PIR em psychedelicsinrecovery.org. Nas palavras dela (em inglês): “The 7th Tradition, emphasizing self-sufficiency, is vital for Psychedelics in Recovery (PIR) as it ensures the group remains autonomous and free from external influence.”",
         "About giving to PIR®": "Sobre doar ao PIR®",
-        "PIR® can't accept outside contributions, per its traditions, but it can accept donations, and other organizations have sponsored the journey. The full wording is being written alongside PIR's privacy policy, its shop, books and merchandise, and will replace this note.": "O PIR® não pode aceitar contribuições de fora, segundo as suas tradições, mas pode aceitar doações, e outras organizações já patrocinaram a caminhada. O texto completo está sendo escrito junto com a política de privacidade do PIR, a sua loja, livros e produtos, e vai substituir esta nota.",
+        "Ways to give": "Formas de doar",
+        "Receipts and taxes, and thanks by name, are on the giving page.": "Recibos e impostos, e os agradecimentos por nome, estão na página de doações.",
+        "Open the giving page": "Abrir a página de doações",
+        "This GitHub home takes no payment and holds nothing: gifts go through PIR's own page. PIR® can't accept outside contributions, per its traditions, but it can accept donations, and other organizations have sponsored the journey. The full wording is being written alongside PIR's privacy policy, its shop, books and merchandise, and will replace this note.": "Este espaço no GitHub não recebe pagamentos nem guarda nada: as doações passam pela própria página do PIR. O PIR® não pode aceitar contribuições de fora, segundo as suas tradições, mas pode aceitar doações, e outras organizações já patrocinaram a caminhada. O texto completo está sendo escrito junto com a política de privacidade do PIR, a sua loja, livros e produtos, e vai substituir esta nota.",
         "Contribution ledger": "Registro de contribuições",
         "People and organizations who have given time, skills or gifts to PIR's GitHub home, and agreed to be thanked here: people by first name and last initial, in keeping with PIR's anonymity traditions.": "Pessoas e organizações que deram tempo, habilidades ou presentes à casa do PIR no GitHub e aceitaram ser agradecidas aqui: as pessoas, pelo primeiro nome e a inicial do sobrenome, de acordo com as tradições de anonimato do PIR.",
         "Giving from a crypto wallet is planned for this page: one button for browser wallets, phone wallets and email sign-in. It isn't open yet.": "Doar com uma carteira cripto está planejado para esta página: um único botão para carteiras do navegador, carteiras do celular e login por e-mail. Ainda não está aberto.",
@@ -1298,7 +1313,10 @@
         "Open the 7th Tradition page": "Ouvrir la page de la 7e Tradition",
         "PIR's own donation page on psychedelicsinrecovery.org. In its words: “The 7th Tradition, emphasizing self-sufficiency, is vital for Psychedelics in Recovery (PIR) as it ensures the group remains autonomous and free from external influence.”": "La page de dons de PIR sur psychedelicsinrecovery.org. Selon ses mots (en anglais) : “The 7th Tradition, emphasizing self-sufficiency, is vital for Psychedelics in Recovery (PIR) as it ensures the group remains autonomous and free from external influence.”",
         "About giving to PIR®": "À propos des dons à PIR®",
-        "PIR® can't accept outside contributions, per its traditions, but it can accept donations, and other organizations have sponsored the journey. The full wording is being written alongside PIR's privacy policy, its shop, books and merchandise, and will replace this note.": "PIR® ne peut pas accepter de contributions extérieures, selon ses traditions, mais il peut accepter des dons, et d'autres organisations ont parrainé le chemin. Le texte complet est en cours d'écriture avec la politique de confidentialité de PIR, sa boutique, ses livres et ses produits, et remplacera cette note.",
+        "Ways to give": "Façons de donner",
+        "Receipts and taxes, and thanks by name, are on the giving page.": "Les reçus et impôts, et les remerciements par nom, sont sur la page de dons.",
+        "Open the giving page": "Ouvrir la page de dons",
+        "This GitHub home takes no payment and holds nothing: gifts go through PIR's own page. PIR® can't accept outside contributions, per its traditions, but it can accept donations, and other organizations have sponsored the journey. The full wording is being written alongside PIR's privacy policy, its shop, books and merchandise, and will replace this note.": "Cet espace GitHub ne reçoit aucun paiement et ne garde rien : les dons passent par la page de PIR. PIR® ne peut pas accepter de contributions extérieures, selon ses traditions, mais il peut accepter des dons, et d'autres organisations ont parrainé le chemin. Le texte complet est en cours d'écriture avec la politique de confidentialité de PIR, sa boutique, ses livres et ses produits, et remplacera cette note.",
         "Contribution ledger": "Registre des contributions",
         "People and organizations who have given time, skills or gifts to PIR's GitHub home, and agreed to be thanked here: people by first name and last initial, in keeping with PIR's anonymity traditions.": "Les personnes et organisations qui ont donné du temps, des compétences ou des dons à la maison GitHub de PIR, et qui ont accepté d'être remerciées ici : les personnes par leur prénom et l'initiale de leur nom, selon les traditions d'anonymat de PIR.",
         "Giving from a crypto wallet is planned for this page: one button for browser wallets, phone wallets and email sign-in. It isn't open yet.": "Donner depuis un portefeuille crypto est prévu pour cette page : un seul bouton pour les portefeuilles du navigateur, ceux du téléphone et la connexion par courriel. Ce n'est pas encore ouvert.",
@@ -1535,7 +1553,10 @@
         "Open the 7th Tradition page": "Seite zur 7. Tradition öffnen",
         "PIR's own donation page on psychedelicsinrecovery.org. In its words: “The 7th Tradition, emphasizing self-sufficiency, is vital for Psychedelics in Recovery (PIR) as it ensures the group remains autonomous and free from external influence.”": "PIRs eigene Spendenseite auf psychedelicsinrecovery.org. In ihren Worten (auf Englisch): “The 7th Tradition, emphasizing self-sufficiency, is vital for Psychedelics in Recovery (PIR) as it ensures the group remains autonomous and free from external influence.”",
         "About giving to PIR®": "Über das Geben an PIR®",
-        "PIR® can't accept outside contributions, per its traditions, but it can accept donations, and other organizations have sponsored the journey. The full wording is being written alongside PIR's privacy policy, its shop, books and merchandise, and will replace this note.": "PIR® kann nach seinen Traditionen keine Beiträge von außen annehmen, aber Spenden, und andere Organisationen haben den Weg gefördert. Der vollständige Wortlaut entsteht zusammen mit PIRs Datenschutzerklärung, seinem Shop, Büchern und Merchandise und wird diesen Hinweis ersetzen.",
+        "Ways to give": "Möglichkeiten zu geben",
+        "Receipts and taxes, and thanks by name, are on the giving page.": "Belege und Steuern sowie der namentliche Dank stehen auf der Spendenseite.",
+        "Open the giving page": "Spendenseite öffnen",
+        "This GitHub home takes no payment and holds nothing: gifts go through PIR's own page. PIR® can't accept outside contributions, per its traditions, but it can accept donations, and other organizations have sponsored the journey. The full wording is being written alongside PIR's privacy policy, its shop, books and merchandise, and will replace this note.": "Dieser GitHub-Auftritt nimmt keine Zahlungen an und verwahrt nichts: Spenden laufen über PIRs eigene Seite. PIR® kann nach seinen Traditionen keine Beiträge von außen annehmen, aber Spenden, und andere Organisationen haben den Weg gefördert. Der vollständige Wortlaut entsteht zusammen mit PIRs Datenschutzerklärung, seinem Shop, Büchern und Merchandise und wird diesen Hinweis ersetzen.",
         "Contribution ledger": "Beitragsregister",
         "People and organizations who have given time, skills or gifts to PIR's GitHub home, and agreed to be thanked here: people by first name and last initial, in keeping with PIR's anonymity traditions.": "Menschen und Organisationen, die PIRs Zuhause auf GitHub Zeit, Können oder Gaben geschenkt haben und hier bedankt werden möchten: Menschen mit Vornamen und dem Anfangsbuchstaben des Nachnamens, im Einklang mit PIRs Anonymitätstraditionen.",
         "Giving from a crypto wallet is planned for this page: one button for browser wallets, phone wallets and email sign-in. It isn't open yet.": "Geben aus einer Krypto-Wallet ist für diese Seite geplant: ein Knopf für Browser-Wallets, Handy-Wallets und Anmeldung per E-Mail. Es ist noch nicht offen.",
