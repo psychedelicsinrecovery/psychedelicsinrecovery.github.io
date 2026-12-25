@@ -348,10 +348,14 @@ arrival-nav .arr-nav-menu > .arr-frame > .arr-in {
   color: var(--heading);
 }
 /* On the portal's own pages, the dock keeps clear of the cookie: its row starts to the right of the cookie's
-   corner. (This file is shared with the AstroLog and the desks, which have no cookie yet.) */
+   corner, and ends before the two buttons that go up and down. (This file is shared with the AstroLog and the desks, which have no cookie yet.) */
 html[data-arrival-site="portal"] .dock {
   padding-left: 4.25rem;
-  padding-right: 4.25rem;
+  padding-right: 6.25rem;
+}
+/* Up and down (nav/, from my-template patterns/up-and-down) stand at the right end of the dock. */
+:root {
+  --nav-foot: 2.75rem;
 }
 
 /* The give window (give-window/give-window.js): the kit's dialog and give cards, with the headings one step
