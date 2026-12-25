@@ -18,6 +18,8 @@
 
 [![Website](https://img.shields.io/badge/🌐_Website-www.psychedelicsinrecovery.org-2E7D32?style=flat)](https://www.psychedelicsinrecovery.org)
 [![GitHub Portal](https://img.shields.io/badge/GitHub-psychedelicsinrecovery.github.io-181717?style=flat&logo=github&logoColor=white)](https://psychedelicsinrecovery.github.io)
+[![AstroLog: changelog and library](https://img.shields.io/badge/AstroLog-changelog_%26_library-5b2bb5?style=flat)](https://psychedelicsinrecovery.github.io/changelog-astro-public/)
+[![Reading room, for visitors](https://img.shields.io/badge/Reading_room-for_visitors-3b1f6e?style=flat)](https://psychedelicsinrecovery.github.io/reading-room-public/)
 &nbsp;
 [![Status](https://img.shields.io/badge/Status-%F0%9F%94%A7%20In%20Development-orange?style=flat)](https://github.com/psychedelicsinrecovery)
 <br>
